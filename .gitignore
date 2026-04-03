@@ -1,0 +1,13 @@
+# 忽略所有
+*
+# 只跟踪记忆相关文件
+!.gitignore
+!MEMORY.md
+!memory/
+!memory/**/*.md
+!USER.md
+!IDENTITY.md
+!TOOLS.md
+!SOUL.md
+!scripts/
+!scripts/*.sh
