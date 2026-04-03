@@ -16,6 +16,10 @@
 - 2026-04-03: 确认使用文件持久化方案应对 KV Cache TTL 限制
 - 每次重要对话后主动更新 memory/YYYY-MM-DD.md
 
+## 部署环境
+- 免费云 Playground，有时间限制，实例会被销毁后重新部署
+- Git 备份已配置：https://github.com/wangshashagit/openclaw-memory.git
+- crontab 每小时自动备份记忆文件
+
 ## 待办
-- [ ] 用户提供 GitHub 仓库地址，配置 Git 备份
 - [ ] 确认用户偏好和工作场景
